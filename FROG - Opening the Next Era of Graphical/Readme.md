@@ -53,6 +53,7 @@ The objective is to open a new category of industrial programming infrastructure
   <li><a href="./Heilmeier.md">Open the FROG Heilmeier framing</a></li>
   <li><a href="https://github.com/Graiphic/FROG">Open the FROG specification repository</a></li>
   <li><a href="https://graiphic.github.io/FROG/">Open the FROG specification GitHub Pages</a></li>
+  <li><a href="../The%20Graiphic%20Ecosystem%20for%20Industrial%20Disruption/README.md">Read the Graiphic industrial ecosystem whitepaper</a></li>
   <li><a href="../README.md">Return to the Graiphic GO Whitepaper Series</a></li>
 </ul>
 

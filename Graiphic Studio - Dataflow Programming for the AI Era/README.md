@@ -89,6 +89,7 @@ The [Heilmeier framing](./Heilmeier.md) reproduces Appendix C and sets out the o
 
 ## Further reading and contact
 
+- [The Graiphic Ecosystem for Industrial Disruption](../The%20Graiphic%20Ecosystem%20for%20Industrial%20Disruption/README.md) carries this approach into proposed test bench engineering.
 - [Read the complete whitepaper 1.0](./Graiphic_Studio_Whitepaper_1.0.pdf)
 - [Read the Heilmeier framing](./Heilmeier.md)
 - [Explore the FROG specification](https://github.com/Graiphic/FROG)
